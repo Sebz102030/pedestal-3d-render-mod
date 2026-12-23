@@ -1,0 +1,16 @@
+{
+  "block.pedestals3d.pedestal": "Piedestał wystawowy",
+  "item.pedestals3d.pedestal": "Piedestał wystawowy",
+  "itemGroup.pedestals3d.tab": "Pedestals 3D",
+
+  "gui.pedestals3d.pedestal.title":      "Ustawienia piedestału",
+  "gui.pedestals3d.pedestal.object":     "Obiekt:",
+  "gui.pedestals3d.pedestal.no_objects": "Brak obiektów w /objects/",
+  "gui.pedestals3d.pedestal.label":      "Etykieta (JSON):",
+  "gui.pedestals3d.pedestal.show_label": "Pokaż etykietę nad modelem",
+  "gui.pedestals3d.pedestal.on":         "WŁ",
+  "gui.pedestals3d.pedestal.off":        "WYŁ",
+  "gui.pedestals3d.pedestal.selected":   "Wybrano: %s",
+  "gui.pedestals3d.pedestal.none":       "brak",
+  "gui.pedestals3d.pedestal.save":       "Zapisz"
+}

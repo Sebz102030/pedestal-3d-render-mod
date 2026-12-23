@@ -1,0 +1,16 @@
+{
+  "block.pedestals3d.pedestal": "Display Pedestal",
+  "item.pedestals3d.pedestal": "Display Pedestal",
+  "itemGroup.pedestals3d.tab": "Pedestals 3D",
+
+  "gui.pedestals3d.pedestal.title":      "Configure Pedestal",
+  "gui.pedestals3d.pedestal.object":     "Object:",
+  "gui.pedestals3d.pedestal.no_objects": "No objects in /objects/",
+  "gui.pedestals3d.pedestal.label":      "Label (JSON):",
+  "gui.pedestals3d.pedestal.show_label": "Show the label above the model",
+  "gui.pedestals3d.pedestal.on":         "ON",
+  "gui.pedestals3d.pedestal.off":        "OFF",
+  "gui.pedestals3d.pedestal.selected":   "Selected: %s",
+  "gui.pedestals3d.pedestal.none":       "none",
+  "gui.pedestals3d.pedestal.save":       "Save"
+}

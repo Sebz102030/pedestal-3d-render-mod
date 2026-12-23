@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.pedestals3d]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.4.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pedestals3d]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+    modId="pedestals3d"
+    version="1.0.0"
+    displayName="Pedestals 3D"
+    description='''
+Adds a pedestal block that displays custom 3D objects loaded from the /objects folder.
+Click the pedestal to choose which object to display, set display text, and more.
+'''

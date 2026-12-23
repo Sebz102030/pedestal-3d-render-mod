@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "B",
+    "S"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stone_slab" },
+    "B": { "item": "minecraft:stone_bricks" }
+  },
+  "result": {
+    "item": "pedestals3d:pedestal",
+    "count": 1
+  }
+}
